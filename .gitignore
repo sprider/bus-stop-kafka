@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Python
+*.egg-info/
+dist/
+build/
+
+# Kafka data
+kafka-data/
